@@ -1,46 +1,119 @@
-# 💫 Welcome To My Profile:
-⌨️ Backend Developer<br><br>➕ Follow my Instagram for more.
-
-
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/HuseyinKonakHK)&nbsp;
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/huseyinkonakhk)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/hüseyin-konak-80304b228/)&nbsp; 
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/HuseyinKonak20)&nbsp; 
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@huseyinkonakyt7766) 
-
-# ⁉️ My Information
-![OS](https://img.shields.io/badge/Windows%2011-OS?style=flat&logo=Windows&label=%20OS&color=%2300a1f1)&nbsp; 
-![Editor](https://img.shields.io/badge/Editor-Visual_Studio_Code-informational?style=flat&logo=visual-studio-code&logoColor=white&color=blue)&nbsp; 
-![Browser](https://img.shields.io/badge/Opera%20GX-Browser?style=flat&logo=opera&label=Browser&color=%2300a1f1)
-
-
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=c-sharp&logoColor=white)&nbsp;
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white)&nbsp;
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)&nbsp;
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)&nbsp;
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white)&nbsp;
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)&nbsp;
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=java&logoColor=white)&nbsp; 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white)&nbsp; 
-![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=flat&logo=npm&logoColor=white)&nbsp; 
-![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=flat&logo=jquery&logoColor=white)&nbsp;
-![UNITY](https://img.shields.io/badge/Unity-%2320232a.svg?style=flat&logo=unity&logoColor=white)&nbsp; 
-![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=flat&logo=apache&logoColor=white)&nbsp; 
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=flat&logo=mysql&logoColor=white)&nbsp;
-![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=flat&logo=adobephotoshop&logoColor=white)&nbsp; 
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white)&nbsp; 
-![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=flat&logo=Raspberry-Pi)
-
-# 📊 GitHub Stats:
-<p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=HuseyinKonak&theme=vue-dark&hide_border=false&include_all_commits=true&count_private=true"> <br/><br/>
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=HuseyinKonak&theme=vue-dark&hide_border=false"><br/><br/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HuseyinKonak&theme=vue-dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact">
-<p>
+<div align="center">
+  <h1>Hüseyin Konak</h1>
+  <p><strong>PHP Backend Developer</strong><br>
+  API Engineering · Backend Architecture · Performance Optimization</p>
+  <p>Building reliable, maintainable software for real-world business needs.</p>
+  <p>
+    <a href="https://huseyinkonak.com.tr/"><img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio"></a>
+    <a href="https://www.linkedin.com/in/huseyinkonak/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  </p>
+  <p>Based in Türkiye · Open to remote backend and full-stack opportunities</p>
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=HuseyinKonak&icon=0&color=3)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About me
+
+I am a PHP Backend Developer with **2+ years of professional experience** building and optimizing production-grade applications using CodeIgniter 4 and Laravel. My experience includes REST API design, payment system integration, MySQL query optimization, Redis caching, and automated testing.
+
+I focus on translating business requirements into maintainable backend systems, improving existing applications, and making engineering decisions based on measurable results.
+
+## Engineering impact
+
+| Metric | Result |
+| :--- | :--- |
+| Professional experience | **2+ years** in commercial software development |
+| API performance | **90%** reduction in response time |
+| Response time | **5,000 ms → 500 ms** |
+| Platform scale | **10,000** charging stations supported |
+
+<sub>Performance and platform scale figures refer to my work on ŞarjCenter.</sub>
+
+## Selected work
+
+### ŞarjCenter · Electric vehicle charging platform
+
+Optimized backend API performance on a commercial platform supporting 10,000 charging stations, reducing response time from 5 seconds to 500 milliseconds.
+
+**Focus:** API development, backend performance, database optimization.
+
+### Darphane · E-commerce platform
+
+Contributed to backend development for a commercial e-commerce application.
+
+**Focus:** PHP, backend development, e-commerce systems.
+
+### EduSysVerse · Education technology platform
+
+Worked on containerized backend infrastructure and service communication using Docker, MQTT, Redis, and MongoDB.
+
+**Focus:** Service communication, application data, containerized infrastructure.
+
+## Technical expertise
+
+**Backend development**
+
+![PHP](https://img.shields.io/badge/PHP-18181B?style=flat-square&logo=php&logoColor=white)
+![CodeIgniter 4](https://img.shields.io/badge/CodeIgniter%204-18181B?style=flat-square&logo=codeigniter&logoColor=EF4223)
+![Laravel](https://img.shields.io/badge/Laravel-18181B?style=flat-square&logo=laravel&logoColor=FF2D20)
+![Node.js](https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=8CC84B)
+![Fastify](https://img.shields.io/badge/Fastify-18181B?style=flat-square&logo=fastify&logoColor=white)
+
+**Databases & caching**
+
+![MySQL](https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-18181B?style=flat-square&logo=mongodb&logoColor=47A248)
+![Redis](https://img.shields.io/badge/Redis-18181B?style=flat-square&logo=redis&logoColor=FF4438)
+
+**API & real-time communication**
+
+![REST API](https://img.shields.io/badge/REST%20API-18181B?style=flat-square)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-18181B?style=flat-square&logo=openapiinitiative&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-18181B?style=flat-square&logo=swagger&logoColor=85EA2D)
+![WebSocket](https://img.shields.io/badge/WebSocket-18181B?style=flat-square)
+![MQTT](https://img.shields.io/badge/MQTT-18181B?style=flat-square)
+
+**Infrastructure & deployment**
+
+![Docker](https://img.shields.io/badge/Docker-18181B?style=flat-square&logo=docker&logoColor=2496ED)
+![Linux](https://img.shields.io/badge/Linux-18181B?style=flat-square&logo=linux&logoColor=FCC624)
+![Apache](https://img.shields.io/badge/Apache-18181B?style=flat-square&logo=apache&logoColor=white)
+![MinIO](https://img.shields.io/badge/MinIO-18181B?style=flat-square)
+
+**Frontend & mobile**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-18181B?style=flat-square&logo=react&logoColor=61DAFB)
+
+## Engineering principles
+
+| Discipline | Focus |
+| :--- | :--- |
+| Architecture | Clear responsibilities, maintainable modules, appropriate abstractions |
+| API engineering | Consistent contracts, documentation, third-party integrations |
+| Performance | Query optimization, effective caching, measurable improvements |
+| Quality | Automated testing, predictable behavior, readable code |
+| Operations | Reproducible deployments and maintainable infrastructure |
+
+## Recognition & leadership
+
+- **FIRST Robotics Competition (FRC)** — Team mentoring and technical guidance; mentor recognition at the 2026 Ankara Regional.
+- **HP EdTech** — Second-place competition achievement.
+
+## Beyond backend development
+
+I am also expanding my knowledge of Python, AI technologies, robotics, and industrial automation, with an interest in connecting software to real-world systems.
+
+## GitHub activity
+
+Explore my [public repositories](https://github.com/HuseyinKonak?tab=repositories) and [GitHub profile](https://github.com/HuseyinKonak) for source code and contribution activity. Commercial project work is described above independently of public repository activity.
+
+---
+
+<div align="center">
+  <p><strong>Interested in reliable software and practical engineering.</strong></p>
+  <p>Open to remote PHP backend and full-stack roles.</p>
+  <p><a href="https://huseyinkonak.com.tr/">Personal website</a> · <a href="https://www.linkedin.com/in/huseyinkonak/">LinkedIn</a></p>
+</div>
